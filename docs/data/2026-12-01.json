@@ -1,0 +1,367 @@
+[
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2611.38684",
+    "title": "A Calorimetric Framework for Energy Partition in GW170817/GRB 170817A",
+    "authors": [
+      "Rupam Samanta",
+      "Shabnam Iyyani",
+      "Surya Vamshi Allada"
+    ],
+    "link": "https://arxiv.org/abs/2611.38684"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2611.40222",
+    "title": "Fast finite-width CMB B modes from narrow primordial spectra",
+    "authors": [
+      "Yuki Inoue"
+    ],
+    "link": "https://arxiv.org/abs/2611.40222"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2611.40423",
+    "title": "Constraining Attohertz Gravitational Waves with the Integrated Sachs-Wolfe Effect",
+    "authors": [
+      "Jason Kumar",
+      "Tao Xu"
+    ],
+    "link": "https://arxiv.org/abs/2611.40423"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2611.41070",
+    "title": "Gravitational waves from corrugated bubble walls",
+    "authors": [
+      "Ariel Megevand",
+      "Federico Agustin Membiela"
+    ],
+    "link": "https://arxiv.org/abs/2611.41070"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2611.41349",
+    "title": "Search for Coincidences between IceCube Sub-TeV Neutrinos and Sub-Threshold Gravitational Wave Events in the LIGO-Virgo-KAGRA Third Observing Run",
+    "authors": [
+      "R. Abbasi",
+      "M. Ackermann",
+      "J. Adams",
+      "J. A. Aguilar",
+      "M. Ahlers",
+      "S. Ali",
+      "O. Altug",
+      "N. M. Amin",
+      "K. Andeen",
+      "C. Argüelles",
+      "S. Athanasiadou",
+      "S. N. Axani",
+      "R. Babu",
+      "X. Bai",
+      "A. Balagopal V.",
+      "S. W. Barwick",
+      "V. Basu",
+      "R. Bay",
+      "J. J. Beatty",
+      "J. Becker Tjus",
+      "J. Beise",
+      "C. Bellenghi",
+      "S. Benkel",
+      "S. BenZvi",
+      "D. Berley",
+      "E. Bernardini",
+      "D. Z. Besson",
+      "E. Blaufuss",
+      "L. Bloom",
+      "S. Blot",
+      "F. Bontempo",
+      "J. Y. Book Motzkin",
+      "C. Boscolo Meneguolo",
+      "S. Böser",
+      "O. Botner",
+      "J. Braun",
+      "B. Brinson",
+      "Z. Brisson-Tsavoussis",
+      "L. Brusa",
+      "A. Burgos Mondéjar",
+      "R. T. Burley",
+      "D. Butterfield",
+      "K. Carloni",
+      "J. Carpio",
+      "N. Chau",
+      "Y. C. Chen",
+      "Z. Chen",
+      "D. Chirkin",
+      "S. Choi",
+      "A. Chubarov",
+      "B. A. Clark",
+      "D. A. Coloma Borja",
+      "A. Connolly",
+      "J. M. Conrad",
+      "D. F. Cowen",
+      "C. De Clercq",
+      "J. J. DeLaunay",
+      "D. Delgado",
+      "T. Delmeulle",
+      "S. Deng",
+      "P. Desiati",
+      "K. D. de Vries",
+      "G. de Wasseige",
+      "T. DeYoung",
+      "J. C. Díaz-Vélez",
+      "S. DiKerby",
+      "T. Ding",
+      "M. Dittmer",
+      "A. Domi",
+      "L. Draper",
+      "L. Dueser",
+      "D. Durnford",
+      "K. Dutta",
+      "M. A. DuVernois",
+      "T. Ehrhardt",
+      "L. Eidenschink",
+      "A. Eimer",
+      "C. Eldridge",
+      "P. Eller",
+      "E. Ellinger",
+      "D. Elsässer",
+      "R. Engel",
+      "H. Erpenbeck",
+      "W. Esmail",
+      "S. Eulig",
+      "J. Evans",
+      "P. A. Evenson",
+      "K. L. Fan",
+      "K. Fang",
+      "A. Fattorini",
+      "A. R. Fazely",
+      "A. Fedynitch",
+      "N. Feigl",
+      "C. Finley",
+      "C. Fisher",
+      "D. Fox",
+      "A. Franckowiak",
+      "S. Fukami",
+      "P. Fürst",
+      "J. Gallagher"
+    ],
+    "link": "https://arxiv.org/abs/2611.41349"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2611.41737",
+    "title": "McFACTS: Monte carlo For AGN Channel Testing and Simulation",
+    "authors": [
+      "Jake Postiglione",
+      "Nicolas Posner",
+      "Vera Delfavero",
+      "K.E. Saavik Ford",
+      "Barry McKernan",
+      "Harrison E. Cook",
+      "Miranda McCarthy",
+      "Emily McPike",
+      "Kaila Nathaniel",
+      "Rosalba Perna",
+      "Varun Pritmani",
+      "Shawn Ray",
+      "Richard O'Shaughnessy"
+    ],
+    "link": "https://arxiv.org/abs/2611.41737"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2611.41828",
+    "title": "Gaia in Technicolor. II. Overlooked Post-Common-Envelope Hot Subdwarf Binary Candidates Identified from Their Variability-Encoded CMD Trajectories",
+    "authors": [
+      "Bennett C. Kirby",
+      "Brad N. Barlow",
+      "Violet Trbonja"
+    ],
+    "link": "https://arxiv.org/abs/2611.41828"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2611.41895",
+    "title": "A Machine Learning Assist for Core-Collapse Supernovae Gravitational Wave Detection",
+    "authors": [
+      "Andy H.Y. Chen",
+      "Chia-Jui Chou",
+      "Kuo-Chuan Pan",
+      "Yi Yang",
+      "Shih-Chieh Hsu",
+      "Albert K.H. Kong",
+      "En-Tzu Lin",
+      "Lupin C.-C. Lin",
+      "Yu-Chiung Lin",
+      "Li-Ting Ma",
+      "Surojit Saha",
+      "Sut-Ieng Tam",
+      "Shu-Wei Yeh"
+    ],
+    "link": "https://arxiv.org/abs/2611.41895"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2611.38144",
+    "title": "Gravitational-Wave Fingerprints of White Dwarfs Ignited by Primordial Black Holes",
+    "authors": [
+      "Loris Del Grosso",
+      "Alexander Kusenko",
+      "Shing-Chi Leung",
+      "Surjeet Rajendran"
+    ],
+    "link": "https://arxiv.org/abs/2611.38144"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2611.38926",
+    "title": "Dark-Matter--Gravitational-Wave Coupling in a Perfect Fluid Dark Matter Black Hole: Lensing Estimate and Ringdown Detectability Analyses",
+    "authors": [
+      "Yashmitha Kumaran"
+    ],
+    "link": "https://arxiv.org/abs/2611.38926"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2611.39827",
+    "title": "Opening the high-frequency band of LIGO for persistent gravitational-wave and dark-matter searches",
+    "authors": [
+      "Mai Qiao",
+      "Alexandre Göttel",
+      "Xuanye Fan",
+      "Xing-Yu Chen",
+      "Pia Astone",
+      "Stefano Dal Pra",
+      "Evan Goetz",
+      "Huai-Ke Guo",
+      "Andrew L. Miller",
+      "Lorenzo Silvestri",
+      "Fengwei Yang",
+      "Yue Zhao"
+    ],
+    "link": "https://arxiv.org/abs/2611.39827"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2611.39942",
+    "title": "Prior Convictions: Considerations for analysing weak gravitational-wave signals",
+    "authors": [
+      "Daniel Williams",
+      "John Veitch"
+    ],
+    "link": "https://arxiv.org/abs/2611.39942"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2611.40269",
+    "title": "Narrow-band constraints on primordial gravitational waves from CMB temperature and polarization",
+    "authors": [
+      "Yuki Inoue",
+      "Masashi Hazumi",
+      "Hsiang-Yu Huang"
+    ],
+    "link": "https://arxiv.org/abs/2611.40269"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2611.40789",
+    "title": "Roulettes: A weak lensing formalism for strong lensing -- III. Nonlinear propagation and extended images",
+    "authors": [
+      "Chris Clarkson"
+    ],
+    "link": "https://arxiv.org/abs/2611.40789"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2611.41157",
+    "title": "The window that survives: detectability of gravitational-wave echoes after horizon backreaction",
+    "authors": [
+      "Jahed Abedi"
+    ],
+    "link": "https://arxiv.org/abs/2611.41157"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2611.41484",
+    "title": "Helical Inflationary Magnetogenesis through the Dark Photon Portal",
+    "authors": [
+      "Debottam Nandi"
+    ],
+    "link": "https://arxiv.org/abs/2611.41484"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2611.41497",
+    "title": "Probing Ultralight Dark Matter with Multiband Gravitational Waves: The Full Relativistic Effect of Cloud Self-Gravity",
+    "authors": [
+      "Zhen Zhong",
+      "Chen Yuan",
+      "Xian-Hui Ge"
+    ],
+    "link": "https://arxiv.org/abs/2611.41497"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2611.41749",
+    "title": "Gravitational-wave detection of LISA massive black hole hierarchical triples via line-of-sight acceleration",
+    "authors": [
+      "Zheng Wu",
+      "Manuel Piarulli",
+      "Sylvain Marsat",
+      "Nicola Tamanini"
+    ],
+    "link": "https://arxiv.org/abs/2611.41749"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2611.38180",
+    "title": "On the Gravitational Casimir Effect at Finite Temperature for Gravitational Waves",
+    "authors": [
+      "S. C. Ulhoa",
+      "A. F. Santos",
+      "R. G. G. de Amorim",
+      "G. H. S. Vasconcelos"
+    ],
+    "link": "https://arxiv.org/abs/2611.38180"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2611.38928",
+    "title": "Calibrated post-TOV parameter selection for joint inference of the symmetry-energy slope and gravity",
+    "authors": [
+      "Jiangshan Peng",
+      "Dao-Jun Liu"
+    ],
+    "link": "https://arxiv.org/abs/2611.38928"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2611.41779",
+    "title": "Hyperboloidal Evolution of the Einstein Equations at Null Infinity for Gravitational-Wave Extraction and Matching",
+    "authors": [
+      "Anıl Zenginoğlu",
+      "Andrea Nützi",
+      "Sebastiano Bernuzzi"
+    ],
+    "link": "https://arxiv.org/abs/2611.41779"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2611.41854",
+    "title": "Encoding Gravitational Waves on Quantum Computers",
+    "authors": [
+      "Hong Qi"
+    ],
+    "link": "https://arxiv.org/abs/2611.41854"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2611.41896",
+    "title": "From boundary data to bound states IV: Waveforms",
+    "authors": [
+      "Gregor Kälin",
+      "Rafael A. Porto"
+    ],
+    "link": "https://arxiv.org/abs/2611.41896"
+  }
+]
