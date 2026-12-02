@@ -1,0 +1,161 @@
+[
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.00144",
+    "title": "The Grand-Design Barred-Spiral Galaxy GWS-CC50 Hosting a Broad-Line AGN at $z=2.9088$: Implications for Giant Spiral Formation at Cosmic Noon",
+    "authors": [
+      "Isaac Cheng",
+      "Charles C. Steidel",
+      "Yuanze Ding",
+      "Rui Marques-Chaves",
+      "Zhuyun Zhuang",
+      "Daniel Schaerer",
+      "Naveen A. Reddy"
+    ],
+    "link": "https://arxiv.org/abs/2612.00144"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.00175",
+    "title": "Formation of supermassive black holes in galactic nuclei. III. Merging intermediate-mass black holes and intermediate-mass ratio inspirals as LISA probes of seed growth",
+    "authors": [
+      "Abbas Askar"
+    ],
+    "link": "https://arxiv.org/abs/2612.00175"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.00515",
+    "title": "Internal Josephson effect in gravitational atoms",
+    "authors": [
+      "Wen-Yuan Ai"
+    ],
+    "link": "https://arxiv.org/abs/2612.00515"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.00546",
+    "title": "A Semi-Analytical Method for Estimating the Impact of Post-Recombination Accretion on the Merger Rate of Primordial Black Hole Binaries Dynamically Formed in Virialized Dark Matter Halos",
+    "authors": [
+      "A. Konovalov"
+    ],
+    "link": "https://arxiv.org/abs/2612.00546"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.00650",
+    "title": "Thousandfold Faster Searches via Screened Multiplicative Matched Filtering",
+    "authors": [
+      "Keisi Kacanja",
+      "Alexander H. Nitz"
+    ],
+    "link": "https://arxiv.org/abs/2612.00650"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.00129",
+    "title": "A closer look at modular domain walls and their cosmological implications",
+    "authors": [
+      "Arsenii Titov",
+      "Xin Wang"
+    ],
+    "link": "https://arxiv.org/abs/2612.00129"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.00204",
+    "title": "Wish You Were Heard: Supermassive Black-Hole Binaries Hidden by their Own Gravitational-Wave Background in Lunar and Satellite Laser Ranging",
+    "authors": [
+      "Yann Gouttenoire",
+      "Antonio Iovino",
+      "Sokratis Trifinopoulos",
+      "Miguel Vanvlasselaer"
+    ],
+    "link": "https://arxiv.org/abs/2612.00204"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.00258",
+    "title": "A bound on the nanohertz gravitational-wave background from \\textit{Gaia} DR3 quasar proper motions, and a forecast for DR4",
+    "authors": [
+      "Carlo Contaldi",
+      "Giorgio Mentasti"
+    ],
+    "link": "https://arxiv.org/abs/2612.00258"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.01348",
+    "title": "gwmock: A composable Python ecosystem for gravitational-wave mock data challenges",
+    "authors": [
+      "Isaac C. F. Wong",
+      "Francesco Cireddu",
+      "Robin Chan",
+      "Hanna Stróżyk",
+      "Justin Janquart"
+    ],
+    "link": "https://arxiv.org/abs/2612.01348"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.01409",
+    "title": "Separating the strong field from the mass in gravitational-wave scattering by Kerr black holes",
+    "authors": [
+      "Ginevra Braga",
+      "Raul Jimenez"
+    ],
+    "link": "https://arxiv.org/abs/2612.01409"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.01833",
+    "title": "Remixing Quasi-Normal Modes: Exploring How Detector Calibration Errors Distort Black Hole Spectroscopy",
+    "authors": [
+      "Joshua Sharkey",
+      "John Veitch",
+      "Christopher P. L. Berry"
+    ],
+    "link": "https://arxiv.org/abs/2612.01833"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.01978",
+    "title": "Modelling and validating the binary merger selection function in LVK O4 data",
+    "authors": [
+      "Ana Lorenzo-Medina",
+      "Daniel Beltran-Martinez",
+      "Thomas Dent"
+    ],
+    "link": "https://arxiv.org/abs/2612.01978"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.00067",
+    "title": "The Imprints of Solitonic Dark Matter on Black Hole Geometry and Observables",
+    "authors": [
+      "David Senjaya"
+    ],
+    "link": "https://arxiv.org/abs/2612.00067"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.01095",
+    "title": "Cosmic variance of the stochastic gravitational-wave background with alternative polarizations in pulsar timing arrays",
+    "authors": [
+      "Yu Hu",
+      "Ji-Ming Yu",
+      "Cheng-Gang Shao"
+    ],
+    "link": "https://arxiv.org/abs/2612.01095"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.01129",
+    "title": "Angular Structure of Taiji's Resolving Power for the Transverse Scalar Mode of Gravitational Waves",
+    "authors": [
+      "Bo-Xuan Ge",
+      "Zhoujian Cao"
+    ],
+    "link": "https://arxiv.org/abs/2612.01129"
+  }
+]
