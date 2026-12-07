@@ -1,0 +1,163 @@
+[
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.06408",
+    "title": "The Multimessenger Treasure TROVE: A Community Tool for Quantitative, Real-time Vetting of Candidate Counterparts",
+    "authors": [
+      "Noah Franz",
+      "Nicholas Vieira",
+      "Griffin Hosseinzadeh",
+      "Shivam Panda",
+      "Charles D. Kilpatrick",
+      "David J. Sand",
+      "Wen-fai Fong",
+      "Kate D. Alexander",
+      "K. Azalee Bostroem",
+      "Phelipe Darc",
+      "Bernard Leal",
+      "Phillip Noel",
+      "Kerry Paterson",
+      "Jeniveve Pearson",
+      "Jillian Rastinejad",
+      "Conor Ransome",
+      "Aravind P. Ravi",
+      "Manisha Shrestha",
+      "Bhagya Subrayan",
+      "Maia Williams",
+      "Michael W. Coughlin",
+      "David Coulter",
+      "Hemanth Bommireddy",
+      "Willem B. Hoogendam",
+      "Adam J. Smith",
+      "Kristine Spekkens",
+      "Samuel D. Wyatt"
+    ],
+    "link": "https://arxiv.org/abs/2612.06408"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.07970",
+    "title": "Bubble hydrodynamics with a conserved particle number",
+    "authors": [
+      "Matti Heikinheimo",
+      "Martin Vasar",
+      "Hardi Veermäe"
+    ],
+    "link": "https://arxiv.org/abs/2612.07970"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.06577",
+    "title": "Exorcising ghosts with gravitational waves",
+    "authors": [
+      "Gaetano Lambiase",
+      "Shinji Mukohyama",
+      "Tanmay Kumar Poddar",
+      "Anna Chiara Rescigno"
+    ],
+    "link": "https://arxiv.org/abs/2612.06577"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.06776",
+    "title": "Spin-spin effects on continuous gravitational waves from a triaxial neutron star in a compact binary",
+    "authors": [
+      "Fan-Yun He",
+      "Wen-Fan Feng",
+      "Tan Liu",
+      "Yan Wang"
+    ],
+    "link": "https://arxiv.org/abs/2612.06776"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.06782",
+    "title": "Polar perturbations of relativistic elastic stars with background shear",
+    "authors": [
+      "Brandon B. Le",
+      "Shu Yan Lau",
+      "Siddarth Ajith",
+      "Kent Yagi"
+    ],
+    "link": "https://arxiv.org/abs/2612.06782"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.06852",
+    "title": "Uncovering Orbital Eccentricity in GWTC-3 with IMRESIGMAHM: New Evidence from GW191204_171526",
+    "authors": [
+      "Akash Maurya",
+      "Anuj Mishra",
+      "Kaushik Paul",
+      "Prayush Kumar",
+      "Samanwaya Mukherjee",
+      "Chandra Kant Mishra"
+    ],
+    "link": "https://arxiv.org/abs/2612.06852"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.07301",
+    "title": "Optimizing Passive Optical Recycling For Gravitational-Wave Spectroscopy",
+    "authors": [
+      "Kashif Ammar Yasir"
+    ],
+    "link": "https://arxiv.org/abs/2612.07301"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.07597",
+    "title": "Limits and capabilities of time-domain Gaussianity testing in real gravitational-wave detector data",
+    "authors": [
+      "Ashish Thomas Mathew",
+      "Melissa Lopez",
+      "Sarah Caudill"
+    ],
+    "link": "https://arxiv.org/abs/2612.07597"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.07661",
+    "title": "Gravitational-wave tomography of the Galactic warp with double white dwarfs",
+    "authors": [
+      "Wen-Fan Feng",
+      "Yang Huang",
+      "Ziming Wang",
+      "Han Wang",
+      "Ruo-Yu Guan",
+      "Yong Yuan",
+      "Yan Wang",
+      "Lijing Shao"
+    ],
+    "link": "https://arxiv.org/abs/2612.07661"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.07751",
+    "title": "Gravitational waves and pulsar timing can tell a rotating black-hole mimicker from a Kerr black hole",
+    "authors": [
+      "Ulf Danielsson",
+      "Suvendu Giri"
+    ],
+    "link": "https://arxiv.org/abs/2612.07751"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.07753",
+    "title": "Astrophysical rates of gravitational wave lensing by dark matter subhalos",
+    "authors": [
+      "April Qiu Cheng",
+      "Mark Ho-Yeuk Cheung"
+    ],
+    "link": "https://arxiv.org/abs/2612.07753"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.07786",
+    "title": "What is detected when gravitational waves are detected? The schematised observer and the empirical meaning of theories",
+    "authors": [
+      "Antonio Ferreiro"
+    ],
+    "link": "https://arxiv.org/abs/2612.07786"
+  }
+]
