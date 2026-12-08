@@ -1,0 +1,345 @@
+[
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.08722",
+    "title": "Hadron-Quark Transition from Neutron-Star Observations and Prospects for Kilohertz Gravitational Waves",
+    "authors": [
+      "Yong-Jia Huang"
+    ],
+    "link": "https://arxiv.org/abs/2612.08722"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.09616",
+    "title": "Can the low-mass companion of PSR J1856-0039 be a thermonuclear electron-capture supernova remnant?",
+    "authors": [
+      "Haifan zhu",
+      "Mariano Méndez",
+      "Wei Wang",
+      "Pengfu Tian"
+    ],
+    "link": "https://arxiv.org/abs/2612.09616"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.10109",
+    "title": "A Gaia DR4 catalogue of candidate OB + black hole binaries",
+    "authors": [
+      "S. Janssens",
+      "H. Sana",
+      "J . Vrancken",
+      "K. Deshmukh",
+      "B. Ludwig",
+      "D. Pauli",
+      "D. Takács",
+      "L. Mahy",
+      "V. Varga"
+    ],
+    "link": "https://arxiv.org/abs/2612.10109"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.10409",
+    "title": "The History of Entropy: Primordial Black Hole Mischief?",
+    "authors": [
+      "Shahed Shayan Arani",
+      "George M. Fuller",
+      "Yong-Zhong Qian"
+    ],
+    "link": "https://arxiv.org/abs/2612.10409"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.11263",
+    "title": "Gravitational waves from the nonspherical collapse of halos in the $Λ$CDM Universe",
+    "authors": [
+      "Albert Escrivà",
+      "Tomohiro Harada",
+      "Kazunori Kohri",
+      "Takahiro Terada",
+      "Chul-Moon Yoo"
+    ],
+    "link": "https://arxiv.org/abs/2612.11263"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.11510",
+    "title": "A fast X-ray transient consistent with the cocoon emission from a neutron star merger",
+    "authors": [
+      "Cui-Yuan Dai",
+      "Yu-Han Yang",
+      "Xiang-Yu Wang",
+      "Eleonora Troja",
+      "Yi-Yun Huang",
+      "Jian-He Zheng",
+      "Bing Zhang",
+      "Hua-Li Li",
+      "Dong Xu",
+      "Li-Ping Xin",
+      "Zi-Pei Zhu",
+      "Ailing Wang",
+      "Tao An",
+      "Zhi-Ping Jin",
+      "Qinyu Wu",
+      "Ignacio Pérez-García",
+      "Siyu Wu",
+      "Alberto J. Castro-Tirado",
+      "Maria Gritsevich",
+      "Ruo-Yu Liu",
+      "Yuan Liu",
+      "Zi-Gao Dai",
+      "Xue-Feng Wu",
+      "Weimin Yuan",
+      "Qiu-Ju Huang",
+      "Hai-Wu Pan",
+      "Wenfeng Wen",
+      "Jiahua Wu"
+    ],
+    "link": "https://arxiv.org/abs/2612.11510"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.11665",
+    "title": "Intrinsic Rates of Gamma-Ray Bursts",
+    "authors": [
+      "Eric Burns"
+    ],
+    "link": "https://arxiv.org/abs/2612.11665"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.08198",
+    "title": "Gravitational wave signatures from massive disks around spinning black holes",
+    "authors": [
+      "Jamie Bamber",
+      "Maxwell Rizzo",
+      "Antonios Tsokaros",
+      "Milton Ruiz",
+      "Stuart L. Shapiro"
+    ],
+    "link": "https://arxiv.org/abs/2612.08198"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.08514",
+    "title": "Gravitational wave detection of ultra-compact binary sources using the IDA and USGS seismic arrays",
+    "authors": [
+      "Ray Abma"
+    ],
+    "link": "https://arxiv.org/abs/2612.08514"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.08908",
+    "title": "An Enhanced Feature-Driven Framework for Early Detection and Time-to-Merger Estimation of BNS and NSBH Inspirals in Next-Generation GW Detector Networks",
+    "authors": [
+      "Grigorios Papigkiotis",
+      "Georgios Vardakas",
+      "Nikolaos Stergioulas"
+    ],
+    "link": "https://arxiv.org/abs/2612.08908"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.09177",
+    "title": "Rotational regimes of magnetic field relaxation in newborn neutron stars and their gravitational-wave signatures",
+    "authors": [
+      "Raj Kishor Joshi",
+      "William Cook",
+      "Brynmor Haskell",
+      "Sebastiano Bernuzzi"
+    ],
+    "link": "https://arxiv.org/abs/2612.09177"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.10168",
+    "title": "From stellar winds to pair instability: the metallicity-dependent maximum black-hole mass from Gaia DR4 and DR5",
+    "authors": [
+      "Sara Gholamhoseinian",
+      "Digvijay Wadekar"
+    ],
+    "link": "https://arxiv.org/abs/2612.10168"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.10394",
+    "title": "PhyTS: A Benchmark for Weak-Signal Recovery in Physics Time Series",
+    "authors": [
+      "PhyTS Collaboration",
+      "Benedict Armstrong",
+      "Jeroen Audenaert",
+      "Hannah P. Binney",
+      "Alice Cheng",
+      "Maarten De Vos",
+      "Luis Felipe Koehler Domingues",
+      "Allison Eto",
+      "Mary Feliz",
+      "Joseph Formaggio",
+      "Jessica T. Fry",
+      "Philip Harris",
+      "Ilay Kamai",
+      "Erik Katsavounidis",
+      "Mykyta Kliapets",
+      "Konstantinos Kontras",
+      "Aobo Li",
+      "Paul Pu Liang",
+      "Daniel Muthukrishna",
+      "Christina Reissel",
+      "Daniela Rus",
+      "T. Konstantin Rusch",
+      "Avi Shporer",
+      "Penny L. Slocum",
+      "Talia E. Weiss",
+      "Lindley A. Winslow",
+      "Kyungseop Yoon"
+    ],
+    "link": "https://arxiv.org/abs/2612.10394"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.10543",
+    "title": "gwskills: Curated skills and low-cost Jev routing close the weak-to-frontier agent gap in gravitational-wave research",
+    "authors": [
+      "Tousif Islam",
+      "Zihan Zhou",
+      "Digvijay Wadekar"
+    ],
+    "link": "https://arxiv.org/abs/2612.10543"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.10544",
+    "title": "Validating Autonomous Scientific Modeling: Agent Skills and Black-Hole Recoil Prediction",
+    "authors": [
+      "Tousif Islam",
+      "Digvijay Wadekar"
+    ],
+    "link": "https://arxiv.org/abs/2612.10544"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.10954",
+    "title": "Distinguishability of Neutron Star Equations of State with Next-Generation Gravitational-Wave Detectors",
+    "authors": [
+      "Dae Ik Kim",
+      "Gyeongbin Park",
+      "Hee-Suk Cho",
+      "Chang-Hwan Lee"
+    ],
+    "link": "https://arxiv.org/abs/2612.10954"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.11045",
+    "title": "Black Hole Spins from Ringdown Gravitational Waves",
+    "authors": [
+      "Maximiliano Isi"
+    ],
+    "link": "https://arxiv.org/abs/2612.11045"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.11708",
+    "title": "Operator-Graph Theory of Bayesian Networks: Applications to Binary Black Hole Population Inference and Model Classification",
+    "authors": [
+      "Nathan Steinle",
+      "Aaron Rossi",
+      "Pablo Misael Contreras Barron",
+      "Margherita Maria Ferrari",
+      "Samar Safi-Harb"
+    ],
+    "link": "https://arxiv.org/abs/2612.11708"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.08122",
+    "title": "Polarized lensing and gravitational wave radiation from rational-exponential magnetic black holes",
+    "authors": [
+      "Ali Övgün",
+      "Reggie C. Pantig",
+      "G. Lambiase"
+    ],
+    "link": "https://arxiv.org/abs/2612.08122"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.09749",
+    "title": "Periodic orbit waveforms and axial ringdown of a nonsingular hairy Bardeen black hole",
+    "authors": [
+      "Yi Yang",
+      "Ali Övgün",
+      "Gaetano Lambiase",
+      "Dong Liu",
+      "Zheng-Wen Long"
+    ],
+    "link": "https://arxiv.org/abs/2612.09749"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.10433",
+    "title": "Parameterized Kerr Hypothesis Testing across Alternative Spacetime Metrics using GW230627 and GW250114",
+    "authors": [
+      "Debtroy Das",
+      "Zhe Zhao",
+      "Swarnim Shashank",
+      "Cosimo Bambi"
+    ],
+    "link": "https://arxiv.org/abs/2612.10433"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.10551",
+    "title": "On the Gravitational Stefan-Boltzmann law for Linearised Gravitational Waves",
+    "authors": [
+      "S. C. Ulhoa",
+      "A. F. Santos",
+      "R. G. G. de Amorim",
+      "L. V. A. Cunha"
+    ],
+    "link": "https://arxiv.org/abs/2612.10551"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.10816",
+    "title": "Distance scaling and scalar interference in pulsar timing correlations from a massive stochastic gravitational-wave background",
+    "authors": [
+      "Kun Zhou",
+      "Jin Li"
+    ],
+    "link": "https://arxiv.org/abs/2612.10816"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.11275",
+    "title": "Time-dependent population statistics of gravitational-wave driven compact binaries",
+    "authors": [
+      "Vincenzo Pierro",
+      "Alessandro D.A.M. Spallicci"
+    ],
+    "link": "https://arxiv.org/abs/2612.11275"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.11693",
+    "title": "Nonlinear gravitational tails of Minkowski spacetime: mimickers, spacetime formulae, and the curvature origin of second-order black hole tails",
+    "authors": [
+      "Andrzej Rostworowski"
+    ],
+    "link": "https://arxiv.org/abs/2612.11693"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.11696",
+    "title": "Waveform inaccuracy and missing physics in LISA inference of heavy, aligned-spin black hole binaries",
+    "authors": [
+      "Aurora Abbondanza",
+      "Arnab Dhani",
+      "Diganta Bandopadhyay",
+      "Lorenzo Pompili",
+      "Alessandra Buonanno",
+      "Jonathan Gair"
+    ],
+    "link": "https://arxiv.org/abs/2612.11696"
+  }
+]
