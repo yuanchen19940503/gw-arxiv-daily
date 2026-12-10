@@ -1,0 +1,111 @@
+[
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.15148",
+    "title": "A paucity of low-mass black holes in Gaia DR4 binaries",
+    "authors": [
+      "Qing-Cang Shui",
+      "Xiao-Tian Xu",
+      "Thomas A. Baycroft",
+      "Yanqin Wu",
+      "Dong Lai"
+    ],
+    "link": "https://arxiv.org/abs/2612.15148"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.13853",
+    "title": "Nonlinear dynamics of black-hole microstates",
+    "authors": [
+      "Alexandru Dima",
+      "Marco Melis",
+      "Paolo Pani"
+    ],
+    "link": "https://arxiv.org/abs/2612.13853"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.13890",
+    "title": "Complex-reflectivity measurement, mode mismatch, and back-reflection in serial optical cavities for gravitational-wave detectors",
+    "authors": [
+      "Jacques Ding",
+      "Liu Tao",
+      "Yuhang Zhao",
+      "Isander Ahrend",
+      "Michael Hartman",
+      "Leon Vidal",
+      "Matteo Barsuglia",
+      "Eleonora Capocasa"
+    ],
+    "link": "https://arxiv.org/abs/2612.13890"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.14157",
+    "title": "Constraining the Transition from Neutron Star to Black Hole Formation",
+    "authors": [
+      "Andrea Ceja",
+      "Anarya Ray",
+      "Vicky Kalogera"
+    ],
+    "link": "https://arxiv.org/abs/2612.14157"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.15168",
+    "title": "Cosmological-Model-Independent $H_0$ from GWTC-5.0 Standard Sirens, Unanchored Type Ia Supernovae, and TDCOSMO Time-Delay Lenses",
+    "authors": [
+      "Jing-Zhao Qi",
+      "Xin Zhang"
+    ],
+    "link": "https://arxiv.org/abs/2612.15168"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.15317",
+    "title": "The impact of detector design on inspiral tests of general relativity with Cosmic Explorer and Einstein Telescope",
+    "authors": [
+      "Tayyaba Noureen",
+      "Luca Reali",
+      "Francesco Iacovelli",
+      "Emanuele Berti"
+    ],
+    "link": "https://arxiv.org/abs/2612.15317"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.13827",
+    "title": "Waveform Modeling of Generic Inspiral-Transition-to-Plunge into Kerr Black Holes",
+    "authors": [
+      "Yucheng Yin",
+      "Rico K. L. Lo"
+    ],
+    "link": "https://arxiv.org/abs/2612.13827"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.15082",
+    "title": "Transition to plunge in eccentric mass-asymmetric binary coalescence: I. Composite model from self-force theory",
+    "authors": [
+      "Leor Barack",
+      "Geoffrey Compère",
+      "Guillaume Lhost",
+      "Oliver Long",
+      "Gabriel Andres Piovano"
+    ],
+    "link": "https://arxiv.org/abs/2612.15082"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.15276",
+    "title": "Dark-Matter-Admixed Neutron Stars in Eccentric Binaries: Fisher Forecasts with 3G and IndIGO-D",
+    "authors": [
+      "Syed U. Naqvi",
+      "Hrishika P.",
+      "David Alvarez-Castillo",
+      "Arvind Kumar",
+      "Oleksii Ivanytskyi"
+    ],
+    "link": "https://arxiv.org/abs/2612.15276"
+  }
+]
