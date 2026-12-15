@@ -1,0 +1,197 @@
+[
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.19158",
+    "title": "Angular destabilization in dilaton and axion inflation from two $SU(N)$ gluodynamics",
+    "authors": [
+      "Pirzada",
+      "Haotian Huangfu",
+      "Tianjun Li"
+    ],
+    "link": "https://arxiv.org/abs/2612.19158"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.21259",
+    "title": "The Mass Spectrum of Gaia Black Holes: Stellar Winds, Metallicity, and Gravitational Waves",
+    "authors": [
+      "Debatri Chattopadhyay",
+      "Daniel Marín Pina",
+      "Thomas J. Maccarone"
+    ],
+    "link": "https://arxiv.org/abs/2612.21259"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.21890",
+    "title": "Are dormant and gravitational-wave black holes two distinct populations?",
+    "authors": [
+      "Stefano Rinaldi",
+      "Michela Mapelli",
+      "Daniel Marín Pina"
+    ],
+    "link": "https://arxiv.org/abs/2612.21890"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.22777",
+    "title": "Early Warning and Dynamical Tuning for Cosmic Explorer",
+    "authors": [
+      "Aleyna Akyüz",
+      "Alexander H. Nitz"
+    ],
+    "link": "https://arxiv.org/abs/2612.22777"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.19587",
+    "title": "Probing beyond-Kerr spacetimes with gravitational waves from extreme mass-ratio inspirals",
+    "authors": [
+      "Shammi Tahura",
+      "Asad Mahdi",
+      "Kent Yagi"
+    ],
+    "link": "https://arxiv.org/abs/2612.19587"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.20096",
+    "title": "Double-Peaked Gravitational Waves from Relativistic Inflaton Oscillons",
+    "authors": [
+      "Sai Wang",
+      "Zhi-Chao Zhao"
+    ],
+    "link": "https://arxiv.org/abs/2612.20096"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.20598",
+    "title": "Analytical sensitivity curves of unequal-arm time-delay interferometry",
+    "authors": [
+      "Chunyu Zhang"
+    ],
+    "link": "https://arxiv.org/abs/2612.20598"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.21732",
+    "title": "Lorentzian quasi-Euclidean Kerr black hole",
+    "authors": [
+      "Francesco Carmelo Arturi",
+      "Giuseppe Ficarra",
+      "Sergio Servidio"
+    ],
+    "link": "https://arxiv.org/abs/2612.21732"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.21844",
+    "title": "Viscous Dissipation of Gravitational Waves from Cosmic Strings",
+    "authors": [
+      "Kazuto Nakamura"
+    ],
+    "link": "https://arxiv.org/abs/2612.21844"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.21853",
+    "title": "Embedded Microlensing Detection Rates in the Einstein Telescope from Binary Black Hole Mergers",
+    "authors": [
+      "Kailib Ryan Doney",
+      "Otto Hannuksela"
+    ],
+    "link": "https://arxiv.org/abs/2612.21853"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.21898",
+    "title": "Superconvergent discontinuous Galerkin solver for the s=+/-2 Bardeen-Press equation with eccentric point-particle sources",
+    "authors": [
+      "Som Dev Bishoyi",
+      "Scott E. Field",
+      "Gaurav Khanna",
+      "Sigal Gottlieb",
+      "Manas Vishal"
+    ],
+    "link": "https://arxiv.org/abs/2612.21898"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.22021",
+    "title": "Gamma-ray period stability and pulsar timing array limits on supermassive binary black hole candidates in blazars",
+    "authors": [
+      "Alberto Domínguez",
+      "Adithiya Dinesh",
+      "Juan García-Bellido"
+    ],
+    "link": "https://arxiv.org/abs/2612.22021"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.22868",
+    "title": "Massive Spectator Loops in the Primordial Tensor Spectrum",
+    "authors": [
+      "Hassan Firouzjahi",
+      "Haidar Sheikhahmadi"
+    ],
+    "link": "https://arxiv.org/abs/2612.22868"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.15656",
+    "title": "New forecasts for ultra-light superradiant clouds from atomic interferometers, LISA and 3G gravitational wave detectors",
+    "authors": [
+      "Diego Blas",
+      "Dhruv-Pathak Govardhan",
+      "Christopher McCabe"
+    ],
+    "link": "https://arxiv.org/abs/2612.15656"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.19772",
+    "title": "Finite-Time Coherence and Dissipative-Physics Identifiability in Extreme-Mass-Ratio Inspirals",
+    "authors": [
+      "Jingxu Wu",
+      "Junyi Zhang",
+      "Liangyu Luo"
+    ],
+    "link": "https://arxiv.org/abs/2612.19772"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.20464",
+    "title": "A phase-coherence statistic with a distribution-free null for pulsar timing arrays and its application to the NANOGrav 15-year data",
+    "authors": [
+      "Allah Ditta",
+      "Xia Tiecheng",
+      "M. Yousaf",
+      "Asifa Ashraf",
+      "Farruh Atamurotov",
+      "Asalkhon Alimova",
+      "Farkhod Botirov"
+    ],
+    "link": "https://arxiv.org/abs/2612.20464"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.21206",
+    "title": "Notes on Vacuum Critical Collapse",
+    "authors": [
+      "Frans Pretorius"
+    ],
+    "link": "https://arxiv.org/abs/2612.21206"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.22304",
+    "title": "Gravitational Perturbations on Eccentric Extreme-Mass-Ratio Inspirals from Granular Stellar-Mass Black Holes",
+    "authors": [
+      "Sheng Long",
+      "Changkai Chen",
+      "Yu Shi",
+      "Zhoujian Cao"
+    ],
+    "link": "https://arxiv.org/abs/2612.22304"
+  }
+]
