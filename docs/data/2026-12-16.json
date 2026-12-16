@@ -1,0 +1,247 @@
+[
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.23131",
+    "title": "A gravitational-wave background from the QCD axion: transition lines from self-gravitating superradiant clouds",
+    "authors": [
+      "Joshua N. Benabou"
+    ],
+    "link": "https://arxiv.org/abs/2612.23131"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.23430",
+    "title": "Scalar-induced gravitational waves as a probe of the pre-BBN expansion history: a LISA forecast",
+    "authors": [
+      "Aya Ghaleb",
+      "Jonas El Gammal",
+      "Gabriele Franciolini",
+      "Theodoros Papanikolaou",
+      "Mauro Pieroni",
+      "Ivonne Zavala"
+    ],
+    "link": "https://arxiv.org/abs/2612.23430"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.24423",
+    "title": "Axion strings and domain walls with global and local symmetries",
+    "authors": [
+      "Kai Murai",
+      "Fuminobu Takahashi"
+    ],
+    "link": "https://arxiv.org/abs/2612.24423"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.24772",
+    "title": "Neutrinos in Core-Collapse Supernovae: Physics, Signals, and Observability",
+    "authors": [
+      "Yudai Suwa"
+    ],
+    "link": "https://arxiv.org/abs/2612.24772"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.24991",
+    "title": "Outer Lagrangian point mass loss is a crucial but underappreciated process in massive binary evolution",
+    "authors": [
+      "Zepei Xing",
+      "Vicky Kalogera",
+      "Jeff Andrews",
+      "Max Briel",
+      "Abhishek Chattaraj",
+      "Seth Gossage",
+      "Philipp M. Srivastava"
+    ],
+    "link": "https://arxiv.org/abs/2612.24991"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.23189",
+    "title": "GWTC-6.0: Population Properties of Merging Compact Binaries",
+    "authors": [
+      "LIGO Scientific Collaboration",
+      "Virgo Collaboration",
+      "KAGRA Collaboration"
+    ],
+    "link": "https://arxiv.org/abs/2612.23189"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.23218",
+    "title": "GWTC-6: Constraints on the Cosmic Expansion Rate and Modified Gravitational-Wave Propagation",
+    "authors": [
+      "LIGO Scientific Collaboration",
+      "Virgo Collaboration",
+      "KAGRA Collaboration"
+    ],
+    "link": "https://arxiv.org/abs/2612.23218"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.23246",
+    "title": "Biases in the Separation of the Stochastic Gravitational-Wave Components at LISA: Source Resolvability Makes the Templates Interdependent",
+    "authors": [
+      "Marco Finetti",
+      "Nikolaos Karnesis",
+      "Germano Nardini"
+    ],
+    "link": "https://arxiv.org/abs/2612.23246"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.23387",
+    "title": "Observational predictions and constraints for USR in Singular α-Attractor models",
+    "authors": [
+      "Michael Bacchi",
+      "Luiz Filipe Guimarães",
+      "Felipe Tovar Falciano"
+    ],
+    "link": "https://arxiv.org/abs/2612.23387"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.23472",
+    "title": "pySeisNN - A computational framework for numerical modeling of Newtonian noise in layered media for surface and underground gravitational-wave detectors",
+    "authors": [
+      "Soumen Koley",
+      "Hadrien Michel",
+      "Frederic Nguyen",
+      "Maxime Fays"
+    ],
+    "link": "https://arxiv.org/abs/2612.23472"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.23563",
+    "title": "GWTC-6.0: Observations Up to the End of the Fourth LIGO-Virgo-KAGRA Observing Run",
+    "authors": [
+      "LIGO Scientific Collaboration",
+      "Virgo Collaboration",
+      "KAGRA Collaboration",
+      "additional authors"
+    ],
+    "link": "https://arxiv.org/abs/2612.23563"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.24172",
+    "title": "Open Data from LIGO, Virgo, and KAGRA through the End of the Fourth Observing Run",
+    "authors": [
+      "LIGO Scientific Collaboration",
+      "Virgo Collaboration",
+      "KAGRA Collaboration"
+    ],
+    "link": "https://arxiv.org/abs/2612.24172"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.24350",
+    "title": "Robust evidence for orbital eccentricity in GW200129",
+    "authors": [
+      "Lorenzo Pompili",
+      "Nihar Gupte",
+      "Aldo Gamboa",
+      "Rhiannon Udall",
+      "Alessandra Buonanno"
+    ],
+    "link": "https://arxiv.org/abs/2612.24350"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.24846",
+    "title": "What a point lens cannot mimic: dark-matter environments of black holes in wave-optics lensing",
+    "authors": [
+      "Alice Garoffolo",
+      "Gianmassimo Tasinato"
+    ],
+    "link": "https://arxiv.org/abs/2612.24846"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.24908",
+    "title": "Reconstructing and interpreting waveform deviations in gravitational-wave astronomy",
+    "authors": [
+      "Rafael M. Santos",
+      "Francisco Duque",
+      "Alexandre Toubiana",
+      "Jonathan R. Gair",
+      "Davide Gerosa"
+    ],
+    "link": "https://arxiv.org/abs/2612.24908"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.25082",
+    "title": "Orbital eccentricity or detector noise? The case of GW191204_171526",
+    "authors": [
+      "Unai Razkin-Zufiaur",
+      "Antoni Ramos-Buades",
+      "Nicholas Cosentino",
+      "Andrés Álvarez",
+      "Jorge Valencia",
+      "Yumeng Xu",
+      "Maria Rosselló-Sastre",
+      "Joan Llobera-Querol",
+      "Cecilio Garcia-Quirós",
+      "Sascha Husa"
+    ],
+    "link": "https://arxiv.org/abs/2612.25082"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.00650",
+    "title": "Thousandfold Faster Searches via Screened Multiplicative Matched Filtering",
+    "authors": [
+      "Keisi Kacanja",
+      "Alexander H. Nitz"
+    ],
+    "link": "https://arxiv.org/abs/2612.00650"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.23621",
+    "title": "Scalar and tensor Cherenkov radiation in Horndeski cosmology",
+    "authors": [
+      "Yu-Qi Dong",
+      "Mohammad Ali Gorji",
+      "Shinji Mukohyama",
+      "Pavel Petrov",
+      "Georg Trenkler"
+    ],
+    "link": "https://arxiv.org/abs/2612.23621"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.25040",
+    "title": "Towards Higher Accuracy Gravitational Waveforms with Compact Finite Differences",
+    "authors": [
+      "Andrew Carroll",
+      "Nathanael Garey",
+      "Eric W. Hirschmann",
+      "David Neilsen",
+      "Luke Papenfuss",
+      "David F. Van Komen",
+      "James Bleazard"
+    ],
+    "link": "https://arxiv.org/abs/2612.25040"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.25048",
+    "title": "Is there coherence in baffle backscattering of ground-based gravitational wave detectors?",
+    "authors": [
+      "M. Andrés-Carcasona",
+      "C. Fernando",
+      "A. Effler",
+      "A. Kontos",
+      "A. Ananyeva",
+      "E. Chick",
+      "M. Evans",
+      "A. F. Helmling-Cornell",
+      "H. Yamamoto"
+    ],
+    "link": "https://arxiv.org/abs/2612.25048"
+  }
+]
