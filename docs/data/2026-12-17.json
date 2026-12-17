@@ -1,0 +1,289 @@
+[
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.25715",
+    "title": "A Relativistic Velocity Aberration-Free Window into Measuring Gravitational Waves with Astrometry",
+    "authors": [
+      "Christopher Anderson",
+      "Tzu-Ching Chang",
+      "Kris Pardo"
+    ],
+    "link": "https://arxiv.org/abs/2612.25715"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.25855",
+    "title": "Runaway Expansion of Unstable Q-Balls",
+    "authors": [
+      "Philip Lu",
+      "Kiyoharu Kawana",
+      "TaeHun Kim"
+    ],
+    "link": "https://arxiv.org/abs/2612.25855"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.27087",
+    "title": "NSF-DOE Vera C. Rubin Observatory follow-up of the sub-solar mass gravitational wave candidate S251112cm",
+    "authors": [
+      "Shreya Anand",
+      "Sean MacBride",
+      "Erin Howard",
+      "Eric Bellm",
+      "Tatiana Acero-Cuellar",
+      "Robert Armstrong",
+      "Alex Drlica-Wagner",
+      "Shenming Fu",
+      "Kenneth Herner",
+      "Lynne Jones",
+      "Kshitija Kelkar",
+      "Robert Lupton",
+      "Tiago Ribeiro",
+      "Bruno O. Sanchez",
+      "Ian Sullivan",
+      "Chin Yi Tan",
+      "Yousuke Utsumi",
+      "W. Michael Wood-Vasey",
+      "Peter Yoachim",
+      "Tomas Ahumada",
+      "Daniel Brethauer",
+      "Mattia Bulla",
+      "Xander Hall",
+      "Lei Hu",
+      "Natalya Johnson",
+      "Antonella Palmese",
+      "Anastasia Alexov",
+      "Erik Dennihy",
+      "Kevin Fanning",
+      "Narayan Khadka",
+      "Kate Napier",
+      "Alysha Shugart",
+      "Paulina Venegas",
+      "Danica Zilkova",
+      "Igor Andreoni",
+      "Keith Bechtol",
+      "Federica Bianco",
+      "Bob Blum",
+      "Michael Coughlin",
+      "Gautham Narayan",
+      "John Banovetz",
+      "Hsin-Fang Chiang",
+      "Johann Cohen-Tanugi",
+      "Anthony M. Englert",
+      "Minhee Hyun",
+      "Tim Jenness",
+      "Yijung Kang",
+      "Malhar Sonaniskar",
+      "Wouter van Reeven"
+    ],
+    "link": "https://arxiv.org/abs/2612.27087"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.27207",
+    "title": "From seeds to supermassive black holes: observational diagnostics of black hole seeding at high redshift",
+    "authors": [
+      "Maulik Bhatt",
+      "Simona Gallerani",
+      "Andrea Pallottini",
+      "Daniel Roberts",
+      "Francesco Shankar",
+      "Andrea Lapi",
+      "Lumen Boco",
+      "Hao Fu"
+    ],
+    "link": "https://arxiv.org/abs/2612.27207"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.25303",
+    "title": "Augmenting Effective-One-Body Waveforms with Quadratic Quasinormal Modes",
+    "authors": [
+      "Francesco Crescimbeni",
+      "Gregorio Carullo"
+    ],
+    "link": "https://arxiv.org/abs/2612.25303"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.25616",
+    "title": "SPEC. I. Spectroscopic PEriod Change of J0651+2844, a Method for LISA Binaries",
+    "authors": [
+      "Warren R. Brown",
+      "Shantanusinh Parmar",
+      "Mukremin Kilic"
+    ],
+    "link": "https://arxiv.org/abs/2612.25616"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.25627",
+    "title": "Adaptive gravitational-wave inference and decision-making at catalogue scale",
+    "authors": [
+      "Nikhil Sarin",
+      "James Alvey"
+    ],
+    "link": "https://arxiv.org/abs/2612.25627"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.26593",
+    "title": "Eccentric memories: a waveform model for the $(\\ell=2,m=0)$ mode of eccentric binary black holes",
+    "authors": [
+      "Maria Rosselló-Sastre",
+      "Antoni Ramos-Buades",
+      "Sascha Husa"
+    ],
+    "link": "https://arxiv.org/abs/2612.26593"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.26755",
+    "title": "LISA time-frequency response for extreme-mass ratio inspirals",
+    "authors": [
+      "Saptarshi Ghosh",
+      "Gaël Servignat",
+      "Quentin Baghi",
+      "Alvin J. K. Chua"
+    ],
+    "link": "https://arxiv.org/abs/2612.26755"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.26964",
+    "title": "Long, high-accuracy SpEC waveforms for black hole-neutron star binaries across mass ratio and tidal deformability",
+    "authors": [
+      "Tia Martineau",
+      "Francois Foucart",
+      "Adhrit Ravichandran",
+      "Vijay Varma",
+      "Scott E.Field",
+      "Mark A. Scheel",
+      "Matthew D. Duez",
+      "Lawrence E. Kidder",
+      "Harald P. Pfeiffer"
+    ],
+    "link": "https://arxiv.org/abs/2612.26964"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.27026",
+    "title": "Chance coincidences and the odds of gravitational-wave--supernova associations",
+    "authors": [
+      "Paul D. Lasky",
+      "Fiona Panther",
+      "Nikhil Sarin"
+    ],
+    "link": "https://arxiv.org/abs/2612.27026"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.27030",
+    "title": "A three-dimensional atlas of the binary black hole population after GWTC-5",
+    "authors": [
+      "Thomas Dent",
+      "Jam Sadiq",
+      "Ana Lorenzo-Medina",
+      "Juan Calderon Bustillo",
+      "Andrew Lundgren"
+    ],
+    "link": "https://arxiv.org/abs/2612.27030"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.27124",
+    "title": "Accelerating Inference of the Neutron Star Equation of State with Normalizing Flows",
+    "authors": [
+      "Joseph David Quinn-Vitabile",
+      "Caleb Ogle",
+      "Jolien Creighton",
+      "Shaon Ghosh",
+      "Anarya Ray"
+    ],
+    "link": "https://arxiv.org/abs/2612.27124"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.25330",
+    "title": "Collapse Dynamics and Radiation of Scalarized Neutron Stars With Realistic Equations of State",
+    "authors": [
+      "José Carlos Olvera-M.",
+      "Daniela D. Doneva",
+      "Pablo Cerdá-Durán",
+      "José A. Font",
+      "Stoytcho S. Yazadjiev"
+    ],
+    "link": "https://arxiv.org/abs/2612.25330"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.25462",
+    "title": "Gravitational wave $w$-modes of rapidly rotating relativistic stars",
+    "authors": [
+      "Kostas D. Kokkotas",
+      "Miguel Gracia-Linares",
+      "Pablo Laguna",
+      "Athanasios Stavropoulos"
+    ],
+    "link": "https://arxiv.org/abs/2612.25462"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.25924",
+    "title": "Probing dark matter using gravitational-wave strong lensing: Characterisation of systematic errors",
+    "authors": [
+      "Souvik Jana",
+      "Koustav N. Maity",
+      "Shasvath J. Kapadia",
+      "Tejaswi Venumadhav",
+      "Parameswaran Ajith"
+    ],
+    "link": "https://arxiv.org/abs/2612.25924"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.25943",
+    "title": "Underground Experiments for High-Frequency Gravitational Waves",
+    "authors": [
+      "Nicola Bortolotti",
+      "Catalina Curceanu",
+      "Jinglong Liu",
+      "Antonino Marciano",
+      "Kristian Piscicchia"
+    ],
+    "link": "https://arxiv.org/abs/2612.25943"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.26662",
+    "title": "Overtone excitation and ringdown of dyonic axion black holes",
+    "authors": [
+      "Jialun Zhao",
+      "Antonio De Felice",
+      "Shinji Tsujikawa"
+    ],
+    "link": "https://arxiv.org/abs/2612.26662"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.26995",
+    "title": "New hardware-accelerated and accurate waveform approximants for fast gravitational wave parameter estimation",
+    "authors": [
+      "Robin Chan",
+      "Harsh Narola",
+      "Thomas C. K. Ng",
+      "Thomas C. K. Ng",
+      "Thibeau Wouters",
+      "Leonardo Ricca",
+      "Samson H. W. Leong",
+      "Metha Prathaban",
+      "James Alvey",
+      "Fabian Gittins",
+      "Chris Van Den Broeck",
+      "Bruno Bertrand",
+      "Archisman Ghosh",
+      "Justin Janquart"
+    ],
+    "link": "https://arxiv.org/abs/2612.26995"
+  }
+]
