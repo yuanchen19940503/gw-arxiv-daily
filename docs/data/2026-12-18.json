@@ -1,0 +1,468 @@
+[
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.27343",
+    "title": "Constraining High-Scale $U(1)$ Phase Transitions with LIGO--Virgo--KAGRA O1--O4a data",
+    "authors": [
+      "Wan-Zhe Feng",
+      "Huai-Ke Guo",
+      "Sheng-Jie Liu",
+      "Ru-Han Rao"
+    ],
+    "link": "https://arxiv.org/abs/2612.27343"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.27753",
+    "title": "Discovery of a hot, 9-minute orbital period, ultra-compact accreting binary: BGEM J1853-1854",
+    "authors": [
+      "Alekzander Kosakowski",
+      "Ingrid Pelisoli",
+      "J. van Roestel",
+      "Felix Arnon Teutloff",
+      "Thomas Kupfer",
+      "William Weitian Yu",
+      "Gavin Ramsay",
+      "Paul J. Groot",
+      "Sumari Barocci-Faul",
+      "Steven D. Bloemen",
+      "V. S. Dhillon",
+      "Victor Moloi",
+      "Danielle L. A. Pieterse",
+      "Simone Scaringi",
+      "Hugo Tranin",
+      "Paul Vreeswijk"
+    ],
+    "link": "https://arxiv.org/abs/2612.27753"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.28462",
+    "title": "Supercooled tachyonic phase transition on the lattice",
+    "authors": [
+      "Morten Will",
+      "Daniel Schmitt"
+    ],
+    "link": "https://arxiv.org/abs/2612.28462"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.27354",
+    "title": "Constraints on dark photons from continuous wave superradiance searches",
+    "authors": [
+      "Masha Baryakhtar",
+      "Ella Henry",
+      "Cristina Mondino"
+    ],
+    "link": "https://arxiv.org/abs/2612.27354"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.27379",
+    "title": "Batched nested sampling with adaptive differential-evolution moves",
+    "authors": [
+      "James Alvey",
+      "Chiara Cecchini",
+      "Mauro Pieroni"
+    ],
+    "link": "https://arxiv.org/abs/2612.27379"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.27401",
+    "title": "Reconstructing LIGO calibration errors and uncertainty over a broad frequency range using neural networks",
+    "authors": [
+      "Dripta Bhattacharjee",
+      "Madeline Wade",
+      "Leslie Wade"
+    ],
+    "link": "https://arxiv.org/abs/2612.27401"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.27770",
+    "title": "Eccentric Extreme-Mass-Ratio Inspirals around Kazakov--Solodukhin Black Holes: Waveform Dephasing and Parameter Degeneracies",
+    "authors": [
+      "Shuai Qi",
+      "Chang Liu",
+      "Guoyang Fu",
+      "Yu-Mei Wu"
+    ],
+    "link": "https://arxiv.org/abs/2612.27770"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.28281",
+    "title": "Enhanced chiral gravitational waves from non-canonical axion inflation with homogeneous backreaction",
+    "authors": [
+      "Jun'ya Kume"
+    ],
+    "link": "https://arxiv.org/abs/2612.28281"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.28488",
+    "title": "Resonant mode excitations in subsolar-mass neutron star binaries",
+    "authors": [
+      "Zhiqiang Miao",
+      "Dong Lai"
+    ],
+    "link": "https://arxiv.org/abs/2612.28488"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.28502",
+    "title": "Constraining Potential Third Bodies around Double White Dwarfs with Electromagnetic and Future Gravitational-Wave Observations",
+    "authors": [
+      "Jie Wu",
+      "Yao Xiao",
+      "Mengfei Sun",
+      "Jin Li"
+    ],
+    "link": "https://arxiv.org/abs/2612.28502"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.28780",
+    "title": "What's the speed limit for classical gravitational wave inference?",
+    "authors": [
+      "James Alvey",
+      "Lawrence Berry",
+      "Chiara Cecchini",
+      "Robin Chan",
+      "Iman Faisal",
+      "Will Handley",
+      "Toby Lovick",
+      "Harsh Narola",
+      "Thomas C. K. Ng",
+      "Mauro Pieroni",
+      "Metha Prathaban",
+      "Nikhil Sarin",
+      "Farah Wallauer",
+      "Isaac C. F. Wong",
+      "Thibeau Wouters",
+      "David Yallup"
+    ],
+    "link": "https://arxiv.org/abs/2612.28780"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.28985",
+    "title": "Neutron-star merger theory at the end of 2026",
+    "authors": [
+      "David Radice"
+    ],
+    "link": "https://arxiv.org/abs/2612.28985"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.29073",
+    "title": "GWTC-6.0: An Introduction to Version 6.0 of the Gravitational-Wave Transient Catalog",
+    "authors": [
+      "LIGO Scientific Collaboration",
+      "Virgo Collaboration",
+      "KAGRA Collaboration",
+      "A. G. Abac",
+      "A. Abe",
+      "I. Abouelfettouh",
+      "F. Acernese",
+      "K. Ackley",
+      "A. Adam",
+      "S. Adhicary",
+      "D. Adhikari",
+      "R. X. Adhikari",
+      "V. K. Adkins",
+      "S. Afroz",
+      "A. Agapito",
+      "D. Agarwal",
+      "M. Agathos",
+      "N. Aggarwal",
+      "S. Aggarwal",
+      "O. D. Aguiar",
+      "I.-L. Ahrend",
+      "L. Aiello",
+      "A. Ain",
+      "P. Ajith",
+      "T. Akutsu",
+      "L. Albers",
+      "W. Ali",
+      "S. Al-Kershi",
+      "C. Allene",
+      "A. Allocca",
+      "H. Almeida Silva Mascalhusk Bernardo Leite",
+      "S. Al-Shammari",
+      "J. A. Alvarez",
+      "S. Alvarez-Lopez",
+      "W. Amar",
+      "A. Amato",
+      "F. Amicucci",
+      "C. Amra",
+      "S. An",
+      "A. B. Anand",
+      "A. Ananyeva",
+      "S. B. Anderson",
+      "W. G. Anderson",
+      "M. Andia",
+      "M. Ando",
+      "F. Andrade-Oliveira",
+      "M. Andrés-Carcasona",
+      "J. L. Andrey",
+      "T. Andrić",
+      "J. Anglin",
+      "M. Ansari",
+      "J. M. Antelis",
+      "S. Antier",
+      "T. Aoki",
+      "M. Aoumi",
+      "E. Z. Appavuravther",
+      "E. A. Appelt",
+      "S. Appert",
+      "S. K. Apple",
+      "K. Arai",
+      "A. Araya",
+      "M. C. Araya",
+      "M. Arca Sedda",
+      "F. Arciprete",
+      "J. S. Areeda",
+      "N. Aritomi",
+      "F. Armato",
+      "S. Armstrong",
+      "N. Arnaud",
+      "M. Arogeti",
+      "R. R. Ashraf",
+      "G. Ashton",
+      "Y. Aso",
+      "L. Asprea",
+      "M. Assiduo",
+      "S. Assis de Souza Melo",
+      "S. M. Aston",
+      "P. Astone",
+      "P. S. Aswathi",
+      "F. Attadio",
+      "F. Aubin",
+      "K. AultONeal",
+      "G. Avallone",
+      "N. Avdeev",
+      "M. S. Averill",
+      "E. A. Avila",
+      "S. Babak",
+      "S. Bae",
+      "S. Bagnasco",
+      "S. Baimukhametova",
+      "L. Baiotti",
+      "T. Baka",
+      "K. A. Baker",
+      "T. Baker",
+      "G. Balbi",
+      "G. Baldi",
+      "N. Baldicchi",
+      "M. Ball",
+      "G. Ballardin",
+      "M. Ballelli"
+    ],
+    "link": "https://arxiv.org/abs/2612.29073"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.29243",
+    "title": "A Gauss recursion for post-Newtonian scattering of spinning compact binaries",
+    "authors": [
+      "Yan Cao"
+    ],
+    "link": "https://arxiv.org/abs/2612.29243"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.27375",
+    "title": "Quasinormal modes and their excitation beyond general relativity. III: formulation of the inhomogeneous problem",
+    "authors": [
+      "Giovanni Tambalo",
+      "Hector O. Silva",
+      "Kostas Glampedakis",
+      "Kent Yagi"
+    ],
+    "link": "https://arxiv.org/abs/2612.27375"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.27391",
+    "title": "Axial perturbations of viscous stars: quasinormal modes, tidal response, and gravitational-wave scattering",
+    "authors": [
+      "Amanda Guerrieri",
+      "Gabriel S. Rocha",
+      "Gabriel S. Denicol",
+      "Raissa F. P. Mendes"
+    ],
+    "link": "https://arxiv.org/abs/2612.27391"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.28222",
+    "title": "Imprint of a transient resonance in gravitational waves from a chaotic orbit",
+    "authors": [
+      "Wenfu Cao",
+      "Li Huang",
+      "Hongsheng Zhang"
+    ],
+    "link": "https://arxiv.org/abs/2612.28222"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.28316",
+    "title": "Gravitational Parametric Instability: A Dynamical Route towards Quantum Gravity",
+    "authors": [
+      "Chunshan Lin"
+    ],
+    "link": "https://arxiv.org/abs/2612.28316"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.28593",
+    "title": "Squeezed Gravitons as a probe of Quantum Gravity",
+    "authors": [
+      "Panagiotis Dorlis",
+      "Nick E. Mavromatos",
+      "Sarben Sarkar"
+    ],
+    "link": "https://arxiv.org/abs/2612.28593"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.29074",
+    "title": "GWTC-6.0: Methods for Identifying and Characterizing Gravitational-wave Transients",
+    "authors": [
+      "LIGO Scientific Collaboration",
+      "Virgo Collaboration",
+      "KAGRA Collaboration",
+      "A. G. Abac",
+      "A. Abe",
+      "I. Abouelfettouh",
+      "F. Acernese",
+      "K. Ackley",
+      "A. Adam",
+      "S. Adhicary",
+      "D. Adhikari",
+      "R. X. Adhikari",
+      "V. K. Adkins",
+      "S. Afroz",
+      "A. Agapito",
+      "D. Agarwal",
+      "M. Agathos",
+      "N. Aggarwal",
+      "S. Aggarwal",
+      "O. D. Aguiar",
+      "I.-L. Ahrend",
+      "L. Aiello",
+      "A. Ain",
+      "P. Ajith",
+      "T. Akutsu",
+      "L. Albers",
+      "W. Ali",
+      "S. Al-Kershi",
+      "C. Allene",
+      "A. Allocca",
+      "H. Almeida Silva Mascalhusk Bernardo Leite",
+      "S. Al-Shammari",
+      "J. A. Alvarez",
+      "S. Alvarez-Lopez",
+      "W. Amar",
+      "A. Amato",
+      "F. Amicucci",
+      "C. Amra",
+      "S. An",
+      "A. B. Anand",
+      "A. Ananyeva",
+      "S. B. Anderson",
+      "W. G. Anderson",
+      "M. Andia",
+      "M. Ando",
+      "F. Andrade-Oliveira",
+      "M. Andrés-Carcasona",
+      "J. L. Andrey",
+      "T. Andrić",
+      "J. Anglin",
+      "M. Ansari",
+      "J. M. Antelis",
+      "S. Antier",
+      "T. Aoki",
+      "M. Aoumi",
+      "E. Z. Appavuravther",
+      "E. A. Appelt",
+      "S. Appert",
+      "S. K. Apple",
+      "K. Arai",
+      "A. Araya",
+      "M. C. Araya",
+      "M. Arca Sedda",
+      "F. Arciprete",
+      "J. S. Areeda",
+      "N. Aritomi",
+      "F. Armato",
+      "S. Armstrong",
+      "N. Arnaud",
+      "M. Arogeti",
+      "R. R. Ashraf",
+      "G. Ashton",
+      "Y. Aso",
+      "L. Asprea",
+      "M. Assiduo",
+      "S. Assis de Souza Melo",
+      "S. M. Aston",
+      "P. Astone",
+      "P. S. Aswathi",
+      "F. Attadio",
+      "F. Aubin",
+      "K. AultONeal",
+      "G. Avallone",
+      "N. Avdeev",
+      "M. S. Averill",
+      "E. A. Avila",
+      "S. Babak",
+      "S. Bae",
+      "S. Bagnasco",
+      "S. Baimukhametova",
+      "L. Baiotti",
+      "T. Baka",
+      "K. A. Baker",
+      "T. Baker",
+      "G. Balbi",
+      "G. Baldi",
+      "N. Baldicchi",
+      "M. Ball",
+      "G. Ballardin",
+      "M. Ballelli"
+    ],
+    "link": "https://arxiv.org/abs/2612.29074"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.29257",
+    "title": "Superradiance from Scattering Amplitudes",
+    "authors": [
+      "Rafael Aoude",
+      "Panagiotis Marinellis",
+      "Alexander Ochirov"
+    ],
+    "link": "https://arxiv.org/abs/2612.29257"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.29283",
+    "title": "Radiative Losses of Spinning Bodies at Fourth Post-Minkowskian Order",
+    "authors": [
+      "Taushif Ahmed",
+      "Syed Mehedi Hasan"
+    ],
+    "link": "https://arxiv.org/abs/2612.29283"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.29344",
+    "title": "Separability of the Motion of Spinning Compact Binaries to 2.5 Post-Newtonian Order",
+    "authors": [
+      "David Podrápský",
+      "Vojtěch Witzany"
+    ],
+    "link": "https://arxiv.org/abs/2612.29344"
+  }
+]
