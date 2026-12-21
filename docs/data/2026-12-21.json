@@ -1,0 +1,145 @@
+[
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.30839",
+    "title": "Non-Gaussianity from an upward step in a single-field inflationary potential and its imprint on primordial black holes and scalar-induced gravitational waves",
+    "authors": [
+      "Xiang Zhang",
+      "Zhao-Huan Yu"
+    ],
+    "link": "https://arxiv.org/abs/2612.30839"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.31140",
+    "title": "An upper bound on soft gravitational wave emission from the early Universe thermal plasma",
+    "authors": [
+      "Satyanarayan Mukhopadhyay"
+    ],
+    "link": "https://arxiv.org/abs/2612.31140"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.29508",
+    "title": "Ferrying stars to the black hole: disruptions, plunges and inspirals with Caronte",
+    "authors": [
+      "Luca Broggi",
+      "Davide Mancieri",
+      "Lukas Arda",
+      "Matteo Bonetti",
+      "Alberto Sesana",
+      "Stanislav Babak"
+    ],
+    "link": "https://arxiv.org/abs/2612.29508"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.29529",
+    "title": "The limits of black hole spectroscopy",
+    "authors": [
+      "Jaime Redondo-Yuste",
+      "Sophia Yi",
+      "Emanuele Berti"
+    ],
+    "link": "https://arxiv.org/abs/2612.29529"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.29761",
+    "title": "A Concept for the LILA Observatory GW Detector",
+    "authors": [
+      "Volker Quetschke",
+      "Teviet Creighton",
+      "Philippe Lognonné",
+      "Mark P. Panning",
+      "Brett N. Shapiro",
+      "Phoenix M. Harris",
+      "James Trippe",
+      "Anjali B. Yelikar",
+      "Karan Jani"
+    ],
+    "link": "https://arxiv.org/abs/2612.29761"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.29942",
+    "title": "How LISA can guide telescopes before massive black holes merge",
+    "authors": [
+      "Argyro Sasli",
+      "Michael W. Coughlin",
+      "Nikolaos Karnesis",
+      "Michael L. Katz",
+      "K. E. Saavik Ford",
+      "Barry McKernan",
+      "Vuk Mandic",
+      "Nikolaos Stergioulas"
+    ],
+    "link": "https://arxiv.org/abs/2612.29942"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.30671",
+    "title": "Beam-weighted mirror surface representation using Hermite-Gauss functions: an alternative to Zernike polynomials",
+    "authors": [
+      "F. A. Feldmann",
+      "A. Bianchi",
+      "A. Soflau",
+      "A. Freise",
+      "A. C. Green"
+    ],
+    "link": "https://arxiv.org/abs/2612.30671"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.30837",
+    "title": "SlotFlow-Max: Amortizing Source Discovery in the LISA Global Fit",
+    "authors": [
+      "Niklas Houba",
+      "Arianna Renzini"
+    ],
+    "link": "https://arxiv.org/abs/2612.30837"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.31042",
+    "title": "Robust neural inference for gravitational waves through test-time adaptation",
+    "authors": [
+      "Maximilian Dax",
+      "Stephen R. Green",
+      "Annalena Kofler",
+      "Nihar Gupte",
+      "Lorenzo Pompili",
+      "Alexandre Göttel",
+      "Michael Pürrer",
+      "Aldo Gamboa",
+      "Jonathan Gair",
+      "Jakob H. Macke",
+      "Alessandra Buonanno",
+      "Bernhard Schölkopf",
+      "Simon Buchholz"
+    ],
+    "link": "https://arxiv.org/abs/2612.31042"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.31193",
+    "title": "Black hole spectroscopy: beyond quasinormal modes",
+    "authors": [
+      "Richard Dyer",
+      "Christopher J. Moore",
+      "Seppe J. Staelens"
+    ],
+    "link": "https://arxiv.org/abs/2612.31193"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.31199",
+    "title": "Rule of thumb for tensor perturbations from generic sources during inflation",
+    "authors": [
+      "Kai Schmitz",
+      "Oleksandr Sobol",
+      "Levin Wissing"
+    ],
+    "link": "https://arxiv.org/abs/2612.31199"
+  }
+]
