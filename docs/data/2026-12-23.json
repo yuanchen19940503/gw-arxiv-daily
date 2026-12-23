@@ -1,0 +1,299 @@
+[
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.36234",
+    "title": "Measuring dense nuclear matter parameters with supernova gravitational waves",
+    "authors": [
+      "Y. S. Abylkairov",
+      "A. Akhmetali",
+      "P. Cerdá-Durán",
+      "J. A. Font",
+      "A. Torres-Forné",
+      "A. S. Schneider",
+      "E. O'Connor",
+      "M. Zanolin",
+      "E. Abdikamalov"
+    ],
+    "link": "https://arxiv.org/abs/2612.36234"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.36375",
+    "title": "Pop-III Stars and their Remnant Black Holes: The First Joint Constraints from JWST and LIGO-Virgo-KAGRA Stochastic Gravitational Wave Background",
+    "authors": [
+      "Harsh Mehta",
+      "Mohit Raj Sah",
+      "Suvodip Mukherjee"
+    ],
+    "link": "https://arxiv.org/abs/2612.36375"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.37245",
+    "title": "Theory-Improved Simulation-Based Inference: Calculate What You Can, Learn the Rest",
+    "authors": [
+      "Vishal Ngairangbam",
+      "Michael Spannowsky"
+    ],
+    "link": "https://arxiv.org/abs/2612.37245"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.37349",
+    "title": "Double Thermal Inflation with a PeV-Scale Flaton: Moduli Dilution and Gravitational Wave Signatures",
+    "authors": [
+      "Hyukjung Kim",
+      "Heeseung Zoe"
+    ],
+    "link": "https://arxiv.org/abs/2612.37349"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.37467",
+    "title": "Fast Machine Learning for Science: A Roadmap",
+    "authors": [
+      "Javier Duarte",
+      "Ryan Kastner",
+      "Thea Aarrestad",
+      "Gert Cauwenberghs",
+      "Yuan-Tang Chou",
+      "Philip Harris",
+      "Tae Min Hong",
+      "Maira Khan",
+      "Zepeng Li",
+      "Mia Liu",
+      "Yue Ma",
+      "Benedikt Maier",
+      "Joey McClenaghan",
+      "David W. Miller",
+      "Corrinne Mills",
+      "Jennifer Ngadiuba",
+      "Joseph D. Osborn",
+      "Rayan Saab",
+      "Jan-Frederik Schulte",
+      "Nhan Tran",
+      "Daniel Abadjiev",
+      "G Abarajithan",
+      "Sagar Addepalli",
+      "Divij Agarwal",
+      "Samer Ali",
+      "Kevin H. Alvarez",
+      "Chiara Amendola",
+      "Benedict Armstrong",
+      "Aman Arora",
+      "Akbota Assan",
+      "Curt Bansil",
+      "Daniel Baxter",
+      "Doug Berry",
+      "Prajita Bhattarai",
+      "Giulio Bianchini",
+      "Oleksandr Borysov",
+      "Daniel Bowring",
+      "Davide Braga",
+      "Grace Bratrud",
+      "Samuel Kai Bright-Thonney",
+      "Christopher Edward Brown",
+      "Luca Buonanno",
+      "David Burnette",
+      "Ivan Amos Cali",
+      "Ana Sofía Calle Muñoz",
+      "Ben Carlson",
+      "Richard Cavanaugh",
+      "Buğra Ceylan",
+      "Fabien Chaix",
+      "Chia-En Chang",
+      "Deep Chatterjee",
+      "Frederic T. Chong",
+      "Seokju Chung",
+      "Diego Ciangottini",
+      "Noah Clarke Hall",
+      "Miles Cochran-Branson",
+      "Max Michael Cohen",
+      "Isaiah Conway",
+      "Arianna Cox",
+      "Matteo Cremonesi",
+      "Dimitrios Danopoulos",
+      "Arghya Ranjan Das",
+      "Abhilasha Dave",
+      "André David",
+      "Suleyman Demirsoy",
+      "Dmitri Peter Demler",
+      "Paul Devouge",
+      "Giuseppe Di Guglielmo",
+      "Karri Folan Di Petrillo",
+      "Daniel Diaz",
+      "Jennet Dickinson",
+      "Sebastian Dittmeier",
+      "Rotem Dover",
+      "Raymond Duenas",
+      "Yuvaraj Elangovan",
+      "Farah Fahim",
+      "Yongbin Feng",
+      "Georgios Flengas",
+      "Abhijith Gandrakota",
+      "Dolores Garcia",
+      "Daniel Gaytan-Villarreal",
+      "Donatella Genovese",
+      "Lino Oscar Gerlach",
+      "Manuel Giffels",
+      "Sabrina Giorgetti",
+      "Maciej Mikolaj Glowacki",
+      "Julia Gonski",
+      "Shitij Govil",
+      "Lindsey Gray",
+      "Eilam Gross",
+      "Andi Gu",
+      "Madhusudan Gujral",
+      "Aarush Gupta",
+      "Bhavya Gupta",
+      "Harshul Gupta",
+      "Rajat Gupta",
+      "Ramya Gurunathan",
+      "Cong Hao",
+      "Ciaran Hasnip",
+      "Benjamin Hawks"
+    ],
+    "link": "https://arxiv.org/abs/2612.37467"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.37732",
+    "title": "On the naturalness of gravitational waves from strong first-order phase transitions",
+    "authors": [
+      "Fabio Bernardo",
+      "Andrea Ianniccari",
+      "Antonio Junior Iovino",
+      "Philipp Schicho"
+    ],
+    "link": "https://arxiv.org/abs/2612.37732"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.36740",
+    "title": "Learning Wave-Optics Gravitational Lensing from the Geometry of Axisymmetric Lenses",
+    "authors": [
+      "Yan Liu",
+      "Tianyu Zhao",
+      "Ziren Luo",
+      "Peng Xu"
+    ],
+    "link": "https://arxiv.org/abs/2612.36740"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.36940",
+    "title": "How isotropic is the nanohertz sky? Anisotropies and their detectability with pulsar timing arrays",
+    "authors": [
+      "Giulia Cusin",
+      "Cyril Pitrou"
+    ],
+    "link": "https://arxiv.org/abs/2612.36940"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.37128",
+    "title": "Probing Short-Wavelength Primordial Gravitational Waves through Scalar CMB Anisotropies",
+    "authors": [
+      "Anastasios Avgoustidis",
+      "Edmund J. Copeland",
+      "Adam Moss",
+      "Juhan Raidal"
+    ],
+    "link": "https://arxiv.org/abs/2612.37128"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.37135",
+    "title": "Impact of Dark-Matter Subhalos on Relaxation and Extreme-Mass-Ratio Inspiral Formation",
+    "authors": [
+      "Chen Feng",
+      "Mu-Chun Chen"
+    ],
+    "link": "https://arxiv.org/abs/2612.37135"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.37626",
+    "title": "Detectable gravity modes in coalescing subsolar neutron stars",
+    "authors": [
+      "Fabian Gittins",
+      "Valerio De Luca",
+      "Loris Del Grosso",
+      "Emanuele Berti"
+    ],
+    "link": "https://arxiv.org/abs/2612.37626"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.37658",
+    "title": "How fast does an orbiting companion erode a dark matter spike? Depletion timescales and dynamical friction from $N$-body simulations",
+    "authors": [
+      "Francesca Scarcella",
+      "Bradley J. Kavanagh"
+    ],
+    "link": "https://arxiv.org/abs/2612.37658"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.35925",
+    "title": "Can gravitational waves probe causal set discreteness? From particle swerves to motional narrowing",
+    "authors": [
+      "Stylianos A. Tsilioukas",
+      "Emmanuel N. Saridakis",
+      "Spyros Basilakos",
+      "Andronikos Paliathanasis"
+    ],
+    "link": "https://arxiv.org/abs/2612.35925"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.36070",
+    "title": "Collapsed Bayesian free-knot spline regression via data augmentation",
+    "authors": [
+      "Matthew C. Edwards"
+    ],
+    "link": "https://arxiv.org/abs/2612.36070"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.36810",
+    "title": "Second-order correlations of relic gravitons via parametric interferometry",
+    "authors": [
+      "Massimo Giovannini"
+    ],
+    "link": "https://arxiv.org/abs/2612.36810"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.37279",
+    "title": "Periodic orbits and gravitational waveforms around rapidly rotating Ellis--Bronnikov wormholes: throat signatures beyond the Kerr bound",
+    "authors": [
+      "Takol Tangphati",
+      "Phongpichit Channuie",
+      "Ayan Banerjee",
+      "Rashed Abu Hammour"
+    ],
+    "link": "https://arxiv.org/abs/2612.37279"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.37309",
+    "title": "Self-gravity in superradiant clouds of ultralight vectors: From ground-state protection to catalytic depletion",
+    "authors": [
+      "Zhen-Hong Lyu",
+      "Rong-Gen Cai",
+      "Shao-Jiang Wang"
+    ],
+    "link": "https://arxiv.org/abs/2612.37309"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.37431",
+    "title": "Sampling the Universe One Observation at a Time",
+    "authors": [
+      "Arnab Dhani",
+      "Jonathan Gair"
+    ],
+    "link": "https://arxiv.org/abs/2612.37431"
+  }
+]
