@@ -1,0 +1,91 @@
+[
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.38160",
+    "title": "3D MHD Simulations of Rotating and Magnetized Core-Collapse Supernovae with the GPU-Accelerated GAMER Code",
+    "authors": [
+      "He-Feng Hsieh",
+      "Inhyeok Song",
+      "Hsi-Yu Schive",
+      "Kuo-Chuan Pan"
+    ],
+    "link": "https://arxiv.org/abs/2612.38160"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.38481",
+    "title": "GFMPFE: inferring supermassive black hole binary parameters from simulated space-based detector data with gaps",
+    "authors": [
+      "Kai Kuang",
+      "Bo Liang",
+      "Minghui Du",
+      "Wei Bian",
+      "Peng Xu",
+      "Ziren Luo"
+    ],
+    "link": "https://arxiv.org/abs/2612.38481"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.38913",
+    "title": "Binary neutron star formation channels: connecting stellar evolution to gravitational-wave observations",
+    "authors": [
+      "Mathieu Venet",
+      "Irina Dvorkin"
+    ],
+    "link": "https://arxiv.org/abs/2612.38913"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.39677",
+    "title": "Supermassive Black Hole--Fuzzy Dark Matter Soliton Binary System",
+    "authors": [
+      "Ke Wang"
+    ],
+    "link": "https://arxiv.org/abs/2612.39677"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.36226",
+    "title": "Quantum selection of torsion and anisotropic gravitational waves in 2+1 dimensions",
+    "authors": [
+      "Jiro Soda",
+      "Maki Takeuchi"
+    ],
+    "link": "https://arxiv.org/abs/2612.36226"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.37839",
+    "title": "Parameterized field regularization for black hole quasinormal modes",
+    "authors": [
+      "Lionel London",
+      "Marica Minucci",
+      "Melize Ferrus",
+      "Michelle Foucoin",
+      "Rodrigo Panosso-Macedo",
+      "Alex Vano-Vinuales"
+    ],
+    "link": "https://arxiv.org/abs/2612.37839"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.38213",
+    "title": "TriPre-GW for data simulation and preprocessing in space-based gravitational-wave detectors",
+    "authors": [
+      "Pan-Pan Wang",
+      "Cheng-Gang Shao"
+    ],
+    "link": "https://arxiv.org/abs/2612.38213"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.39412",
+    "title": "Gravitational-Wave Echoes of a Hubble Drop during Inflation",
+    "authors": [
+      "Huilong Tian",
+      "Anna Tokareva"
+    ],
+    "link": "https://arxiv.org/abs/2612.39412"
+  }
+]
