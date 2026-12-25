@@ -1,0 +1,126 @@
+[
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.39814",
+    "title": "Identifying Subpopulations and Outliers in the GWTC-5.0 Binary Black Hole Merger Population With UMAP",
+    "authors": [
+      "Julius Gassert",
+      "A. J. Amsellem",
+      "I. Magaña Hernandez",
+      "A. Palmese",
+      "B. Poczos"
+    ],
+    "link": "https://arxiv.org/abs/2612.39814"
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.40664",
+    "title": "Scalar-Induced Gravitational Waves from the Reheating of Multimodal, Spinning Primordial Black Holes",
+    "authors": [
+      "Y. Ouchhaine",
+      "T. Toghrai",
+      "A. Daassou",
+      "R. Benbrik"
+    ],
+    "link": "https://arxiv.org/abs/2612.40664"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.35615",
+    "title": "Peccei-Quinn Supercooled Phase transitions, Gravity and Radiative Symmetry Breaking",
+    "authors": [
+      "Hamdan Ahmad",
+      "Filippo Cutrona",
+      "Alberto Salvio"
+    ],
+    "link": "https://arxiv.org/abs/2612.35615"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.40862",
+    "title": "MLP Classification of cWB Triggers for Core-Collapse Supernovae Searches with a Single LIGO Detector",
+    "authors": [
+      "G. M. R. Barbosa",
+      "Y. Zheng",
+      "M. Cavaglià",
+      "O. D. Aguiar"
+    ],
+    "link": "https://arxiv.org/abs/2612.40862"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.40905",
+    "title": "Fractional Bayes Factor in Gravitational-Wave Model Comparisons",
+    "authors": [
+      "Ziming Wang",
+      "Junjie Zhao",
+      "Lijing Shao"
+    ],
+    "link": "https://arxiv.org/abs/2612.40905"
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.40906",
+    "title": "Weighing Models with Gravitational Waves under Prior Uncertainty",
+    "authors": [
+      "Ziming Wang",
+      "Junjie Zhao",
+      "Lijing Shao"
+    ],
+    "link": "https://arxiv.org/abs/2612.40906"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.40252",
+    "title": "A New Detection Statistic for EMRI searches",
+    "authors": [
+      "Curt Cutler",
+      "María José Bustamante-Rosell"
+    ],
+    "link": "https://arxiv.org/abs/2612.40252"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.40304",
+    "title": "Transmission zeros and matter modes in gravitational-wave scattering by a black hole surrounded by a thin fluid shell",
+    "authors": [
+      "Jining Tang",
+      "Hongsheng Zhang"
+    ],
+    "link": "https://arxiv.org/abs/2612.40304"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.41087",
+    "title": "Gravitational waveforms from resonant bound orbits around a hairy Kerr black hole",
+    "authors": [
+      "Sen Yang",
+      "Yu-Peng Zhang",
+      "Yu-Qiang Liu",
+      "Yu-Xiao Liu"
+    ],
+    "link": "https://arxiv.org/abs/2612.41087"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.41190",
+    "title": "A Gauge Theory Correspondence for the Perturbed Universe",
+    "authors": [
+      "Yu-Cheng Wang",
+      "Jing-Rui Zhang",
+      "Tucker Manton",
+      "Yun-Long Zhang"
+    ],
+    "link": "https://arxiv.org/abs/2612.41190"
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.41285",
+    "title": "Summation-by-Parts Scheme for a Conservation Law: Tests on Spherical and Static Backgrounds",
+    "authors": [
+      "Shalabh Gautam",
+      "Anuraag Reddy"
+    ],
+    "link": "https://arxiv.org/abs/2612.41285"
+  }
+]
